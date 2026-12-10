@@ -57,7 +57,7 @@ export default function About() {
               color: '#374151',
               margin: 0
             }}>
-              Founding engineer at Stealth Fintech, building core backend services from zero in Go. Previously a principal-minded backend engineer at Shopee, owning reliability, migrations, and data quality at scale. I drive architecture decisions, production readiness, and measurable business outcomes.
+              Founding engineer at Stealth Fintech, building core backend services from zero in Go. Previously a backend engineer at Shopee, owning reliability, migrations, and data quality at scale. I drive architecture decisions, production readiness, and measurable business outcomes.
             </p>
           </div>
           <div className={styles.grid} style={{ gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'flex-start' }}>

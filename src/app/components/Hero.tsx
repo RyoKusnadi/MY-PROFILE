@@ -25,7 +25,7 @@ const letterAnimation = {
 
 export default function Hero() {
   const title = "Hi, I'm Ryo Kusnadi";
-  const subtitle = "Backend & distributed systems engineer";
+  const subtitle = "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee";
 
   return (
     <section id="home" className={styles.hero}>

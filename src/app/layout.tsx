@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ryo Kusnadi | Software Engineer",
-  description: "Personal profile and portfolio showcasing my work and experience",
+  description: "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee.",
   openGraph: {
     title: "Ryo Kusnadi | Software Engineer",
-    description: "Backend & distributed systems engineer focused on reliability and scale.",
+    description: "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee.",
     url: "https://ryokusnadi.com",
     siteName: "Ryo Kusnadi",
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ryo Kusnadi | Software Engineer",
-    description: "Backend & distributed systems engineer focused on reliability and scale.",
+    description: "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee.",
     images: ["/main.png"],
   },
   icons: {

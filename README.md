@@ -8,7 +8,7 @@ A modern, animated personal portfolio website showcasing work experience, skills
 - **Hero**: Animated introduction with call-to-action buttons
 - **About**: 
   - Personal introduction
-  - Work experience (Shopee, Sat Nusapersada) with expandable details
+  - Work experience (Stealth Fintech, Shopee, Sat Nusapersada) with expandable details
   - Education background
 - **Skills & Expertise**: Categorized technical skills with animations
 - **My Works**:

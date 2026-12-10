@@ -7,6 +7,7 @@ import { useState } from 'react';
 
 export default function About() {
   // Expand/collapse state for each job
+  const [openStealth, setOpenStealth] = useState(false);
   const [openShopeeSenior, setOpenShopeeSenior] = useState(false);
   const [openShopeeEngineer, setOpenShopeeEngineer] = useState(false);
   const [openShopeeJunior, setOpenShopeeJunior] = useState(false);
@@ -56,7 +57,7 @@ export default function About() {
               color: '#374151',
               margin: 0
             }}>
-              Principal-minded backend engineer at Shopee, owning reliability, migrations, and data quality at scale. I drive architecture decisions, production readiness, and measurable business outcomes.
+              Founding engineer at Stealth Fintech, building core backend services from zero in Go. Previously a principal-minded backend engineer at Shopee, owning reliability, migrations, and data quality at scale. I drive architecture decisions, production readiness, and measurable business outcomes.
             </p>
           </div>
           <div className={styles.grid} style={{ gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'flex-start' }}>
@@ -67,6 +68,87 @@ export default function About() {
                 <span style={{fontSize: '1.1em', color: '#aaa', fontWeight: 400}}>(Job)</span>
               </h3>
               <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8 }}>
+                <div
+                  aria-hidden="true"
+                  style={{
+                    width: 32,
+                    height: 32,
+                    borderRadius: 6,
+                    boxShadow: '0 2px 8px #6366f122',
+                    background: 'linear-gradient(135deg, #6366f1 0%, #60a5fa 100%)',
+                    color: '#fff',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontWeight: 700,
+                    fontSize: 11,
+                    letterSpacing: 0.4,
+                    flexShrink: 0,
+                  }}
+                >
+                  SF
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.25 }}>
+                  <span style={{ fontWeight: 700, fontSize: '1.2em', color: '#6366f1', letterSpacing: 1 }}>Stealth Fintech</span>
+                  <span style={{ fontWeight: 500, fontSize: '0.9em', color: '#6b7280' }}>Jakarta, Indonesia (Hybrid)</span>
+                </div>
+              </div>
+              <ul style={{ marginLeft: 0, marginBottom: 12, listStyle: 'none', padding: 0 }}>
+                <li style={{ marginBottom: 12 }}>
+                  <button
+                    onClick={() => setOpenStealth(v => !v)}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 10,
+                      background: openStealth ? 'linear-gradient(90deg, #6366f1 0%, #60a5fa 100%)' : '#f1f5f9',
+                      color: openStealth ? '#fff' : '#222',
+                      border: 'none',
+                      borderRadius: 8,
+                      padding: '0.7rem 1.2rem',
+                      fontWeight: 600,
+                      fontSize: '1em',
+                      boxShadow: openStealth ? '0 4px 16px #6366f133' : '0 2px 8px #0001',
+                      cursor: 'pointer',
+                      transition: 'all 0.2s',
+                      width: '100%',
+                      justifyContent: 'space-between',
+                      marginBottom: 4
+                    }}
+                    aria-expanded={openStealth}
+                  >
+                    <span style={{display:'flex',alignItems:'center',gap:8,flexWrap:'wrap',textAlign:'left'}}>
+                      <span style={{fontSize:'1.1em'}}>Software Engineer (Founding Member)</span>
+                      <span style={{fontWeight:400, fontSize:'0.95em', opacity:0.8, marginLeft:8}}>Jul 2026 – Present</span>
+                    </span>
+                    <span style={{fontSize:'1.3em'}}>{openStealth ? '▼' : '▶'}</span>
+                  </button>
+                  {openStealth && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.3 }}
+                      style={{ margin: '0.5rem 0 0 1.5rem', color: '#374151', fontSize: '1em', background: '#f8fafc', borderRadius: 8, padding: '1rem', boxShadow: '0 2px 8px #0001' }}
+                    >
+                      <p style={{ margin: '0 0 0.75rem', lineHeight: 1.6 }}>
+                        Founding engineer on a new fintech product team, building core backend services from zero in Go.
+                      </p>
+                      <ul style={{ margin: 0, paddingLeft: '1.2rem' }}>
+                        <li>Built the authentication and user management service.</li>
+                        <li>Designed RBAC and a backoffice from scratch, replacing spreadsheets with role-based access and a full audit trail.</li>
+                        <li>Built a risk management service that runs thousands of checks per day to protect users and the platform.</li>
+                        <li>Built asset management services that handle multiple kinds of asset.</li>
+                        <li>Built treasury services to manage balances and fund movements.</li>
+                        <li>Built settlement services that move funds reliably and accurately.</li>
+                        <li>Built reconciliation services that check ledgers against external records and flag mismatches.</li>
+                        <li>Use AI coding agents daily for testing, refactoring and code review, under strict review standards for financial code.</li>
+                      </ul>
+                    </motion.div>
+                  )}
+                </li>
+              </ul>
+
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8, marginTop: 24 }}>
                 <img src="/shopee-logo.png" alt="Shopee Logo" style={{ width: 32, height: 32, objectFit: 'contain', borderRadius: 6, boxShadow: '0 2px 8px #6366f122', mixBlendMode: 'multiply', background: '#fff', padding: 4 }} />
                 <span style={{ fontWeight: 700, fontSize: '1.2em', color: '#2563eb', letterSpacing: 1 }}>Shopee</span>
               </div>
@@ -94,9 +176,9 @@ export default function About() {
                     }}
                     aria-expanded={openShopeeSenior}
                   >
-                    <span style={{display:'flex',alignItems:'center',gap:8}}>
-                      <span style={{fontSize:'1.1em'}}>Senior Software Engineer (Seller Income)</span>
-                      <span style={{fontWeight:400, fontSize:'0.95em', opacity:0.8, marginLeft:8}}>Jan 2025 – Present</span>
+                    <span style={{display:'flex',alignItems:'center',gap:8,flexWrap:'wrap',textAlign:'left'}}>
+                      <span style={{fontSize:'1.1em'}}>Senior Software Engineer - Backend (Clearing)</span>
+                      <span style={{fontWeight:400, fontSize:'0.95em', opacity:0.8, marginLeft:8}}>Jan 2025 – Jul 2026</span>
                     </span>
                     <span style={{fontSize:'1.3em'}}>{openShopeeSenior ? '▼' : '▶'}</span>
                   </button>

@@ -4,57 +4,6 @@ import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import styles from './Skills.module.css';
 
-const skills = [
-  {
-    category: 'Frontend',
-    items: [
-      { name: 'React', level: 90 },
-      { name: 'Next.js', level: 85 },
-      { name: 'TypeScript', level: 80 },
-      { name: 'Tailwind CSS', level: 85 },
-    ],
-  },
-  {
-    category: 'Backend',
-    items: [
-      { name: 'Node.js', level: 80 },
-      { name: 'Express', level: 75 },
-      { name: 'PostgreSQL', level: 70 },
-      { name: 'MongoDB', level: 75 },
-    ],
-  },
-  {
-    category: 'Tools & Others',
-    items: [
-      { name: 'Git', level: 85 },
-      { name: 'Docker', level: 70 },
-      { name: 'AWS', level: 65 },
-      { name: 'CI/CD', level: 75 },
-    ],
-  },
-];
-
-const containerVariants: Variants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
-};
-
-const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 20 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.5,
-    },
-  },
-};
-
 const cardVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: (i: number) => ({
@@ -87,16 +36,16 @@ const categories = [
     skills: [
       '⚡️ Golang — Scalable backend services',
       '🐍 Python — Automation, scripting, data tasks',
-      '🏢 C# — Enterprise & manufacturing apps',
-      '🌐 JavaScript/TypeScript — Web & API development',
     ],
   },
   {
     title: '🗃 Databases & Messaging',
     skills: [
-      '🗄️ PostgreSQL/MySQL — Relational data & transactions',
+      '🗄️ PostgreSQL — Relational data & transactions',
+      '🗄️ MySQL — Relational data & transactions',
       '🚀 Kafka — Event streaming & messaging',
       '⚡️ Redis — Caching & pub/sub',
+      '🔗 gRPC — Service-to-service RPC',
       '📦 Protobuf — Fast RPC serialization',
     ],
   },

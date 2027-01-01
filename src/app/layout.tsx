@@ -13,12 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ryokusnadi.vercel.app"),
   title: "Ryo Kusnadi | Software Engineer",
   description: "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee.",
   openGraph: {
     title: "Ryo Kusnadi | Software Engineer",
     description: "Software Engineer · AI Builder · Open-Source Contributor · Ex-Shopee.",
-    url: "https://ryokusnadi.com",
+    url: "https://ryokusnadi.vercel.app",
     siteName: "Ryo Kusnadi",
     images: [
       {

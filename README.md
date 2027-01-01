@@ -37,12 +37,12 @@ A modern, animated personal portfolio website showcasing work experience, skills
   - CSS Modules
 - **Animations**: [Framer Motion 12.16.0](https://www.framer.com/motion/)
 - **Icons**: [Lucide React](https://lucide.dev/)
-- **Smooth Scrolling**: [Lenis](https://lenis.studio/)
+- **Smooth Scrolling**: Lenis
 
 ## 📁 Project Structure
 
 ```
-my-profile/
+MY-PROFILE/
 ├── public/
 │   ├── me.jpg                    # Profile image
 │   ├── Resume.pdf                # Resume file
@@ -80,7 +80,7 @@ my-profile/
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/RyoKusnadi/MY-PROFILE.git
-   cd my-profile
+   cd MY-PROFILE
    ```
 
 2. **Install dependencies:**
@@ -156,7 +156,7 @@ No environment variables required for basic functionality. GitHub and Medium API
 
 ## 📝 License
 
-MIT License - feel free to use this template for your own portfolio!
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## 👤 Author
 
